@@ -2,38 +2,38 @@
 
 > 🇬🇧 English (default) · [🇫🇷 Français](README.fr.md)
 
-**Outils Windows locaux, réversibles et mesurés** + **apps mobiles privacy-first**.  
-Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune dépendance cloud obligatoire.
+**Local, reversible and measured Windows tools** + **privacy-first mobile apps**.  
+Everything stays on the user's machine: no data sent, no mandatory cloud dependency.
 
-## 🧰 Open source (outils Windows)
+## 🧰 Open source (Windows tools)
 
-| Projet | Ce qu’il fait | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [diskmap](https://github.com/Roger364/diskmap) | Explorateur d’espace disque : taille, dernière activité, suppression réversible par défaut. | Rust |
-| [ramscope](https://github.com/Roger364/ramscope) | Inventaire mémoire, services et démarrage Windows ; réglages réversibles, gains étiquetés mesuré/estimé/non chiffrable. | Rust |
-| [ecoclock-rs-web](https://github.com/Roger364/ecoclock-rs-web) | Configurateur web + crate Rust pour underclocker Windows sans pilote noyau. | TypeScript / Rust |
-| [hygropoint](https://github.com/Roger364/hygropoint) | Estimation de l’humidité relative à partir de données météo publiques. | TypeScript |
+| [diskmap](https://github.com/Roger364/diskmap) | Disk space explorer: size, last activity, reversible deletion by default. | Rust |
+| [ramscope](https://github.com/Roger364/ramscope) | Memory, services and startup inventory for Windows; reversible settings, gains labeled measured/estimated/not quantifiable. | Rust |
+| [ecoclock-rs-web](https://github.com/Roger364/ecoclock-rs-web) | Web configurator + Rust crate to underclock Windows without a kernel driver. | TypeScript / Rust |
+| [hygropoint](https://github.com/Roger364/hygropoint) | Relative humidity estimate from public weather data. | TypeScript |
 
-## 📱 Apps & produits (Bisse Studio)
+## 📱 Apps & products (Bisse Studio)
 
-- **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé (Google Play).
+- **SubAware** — mobile subscription manager (Flutter, Isar, RevenueCat), in closed testing (Google Play).
 
-### Développement Android
+### Android development
 
-- Applications mobiles **Android-first** (Flutter), offline-first et privacy-first : stockage local (Isar), état (Riverpod), monétisation (RevenueCat).
-- Cible Play Store (test fermé) pour SubAware ; autres apps en cours de préparation.
-- Pratiques : permissions minimales, pas de collecte de données, UX sobre.
+- **Android-first** mobile apps (Flutter), offline-first and privacy-first: local storage (Isar), state (Riverpod), monetization (RevenueCat).
+- Play Store target (closed testing) for SubAware; other apps in preparation.
+- Practices: minimal permissions, no data collection, sober UX.
 
-- **Bisse Studio** — site vitrine et catalogue apps : https://bissestudio.ch
+- **Bisse Studio** — showcase site and app catalog: https://bissestudio.ch
 
-## 🛠️ Pratiques
+## 🛠️ Practices
 
-- Windows natif, lecture seule par défaut, actions réversibles, gains jamais inventés.
-- CI GitHub Actions : fmt, clippy, tests, sondes Playwright, releases avec SHA-256.
-- Documentation honnête : limites, incidents et non-testé documentés (SECURITY.md, SAFETY.md).
+- Windows native, read-only by default, reversible actions, gains never invented.
+- GitHub Actions CI: fmt, clippy, tests, Playwright probes, releases with SHA-256.
+- Honest documentation: limits, incidents and untested areas documented (SECURITY.md, SAFETY.md).
 
-## 🔐 Sécurité & contact
+## 🔐 Security & contact
 
-- Signalement de vulnérabilité : voir `SECURITY.md` dans chaque dépôt (canal privé).
-- Contributions : issues et pull requests bienvenues.
-- Contact : contact@bissestudio.ch
+- Vulnerability reporting: see `SECURITY.md` in each repository (private channel).
+- Contributions: issues and pull requests welcome.
+- Contact: contact@bissestudio.ch
