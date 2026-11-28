@@ -1,23 +1,30 @@
 # Roger Briguet — Bisse Studio
 
-Outils Windows locaux, réversibles et mesurés : explorer l'espace disque,
-l'inventaire RAM et les services, l'humidité d'un point précis, l'underclocking
-sobre. Tout reste sur la machine, rien n'est envoyé ailleurs.
+**Outils Windows locaux, réversibles et mesurés** + **apps mobiles privacy-first**.  
+Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune dépendance cloud obligatoire.
 
-## Outils
+## 🧰 Open source (outils Windows)
 
-| Projet | Ce qu'il fait |
-|---|---|
-| [diskmap](https://github.com/Roger364/diskmap) | Explorateur d'espace disque : taille, dernière activité, suppression réversible par défaut. |
-| [ramscope](https://github.com/Roger364/ramscope) | Inventaire mémoire, services et démarrage Windows ; réglages réversibles, gains étiquetés mesuré/estimé/non chiffrable. |
-| [ecoclock-rs-web](https://github.com/Roger364/ecoclock-rs-web) | Configurateur web + crate Rust pour underclocker Windows sans pilote noyau. |
-| [hygropoint](https://github.com/Roger364/hygropoint) | Estimation de l'humidité relative à partir de données météo publiques. |
+| Projet | Ce qu’il fait | Stack |
+|---|---|---|
+| [diskmap](https://github.com/Roger364/diskmap) | Explorateur d’espace disque : taille, dernière activité, suppression réversible par défaut. | Rust |
+| [ramscope](https://github.com/Roger364/ramscope) | Inventaire mémoire, services et démarrage Windows ; réglages réversibles, gains étiquetés mesuré/estimé/non chiffrable. | Rust |
+| [ecoclock-rs-web](https://github.com/Roger364/ecoclock-rs-web) | Configurateur web + crate Rust pour underclocker Windows sans pilote noyau. | TypeScript / Rust |
+| [hygropoint](https://github.com/Roger364/hygropoint) | Estimation de l’humidité relative à partir de données météo publiques. | TypeScript |
 
-## Bisse Studio
+## 📱 Apps & produits (Bisse Studio)
 
-Site : https://bissestudio.ch
+- **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé (Google Play).
+- **Bisse Studio** — site vitrine et catalogue apps : https://bissestudio.ch
 
-## Contact
+## 🛠️ Pratiques
 
-- Signalement de vulnérabilité : voir `SECURITY.md` dans chaque dépôt.
+- Windows natif, lecture seule par défaut, actions réversibles, gains jamais inventés.
+- CI GitHub Actions : fmt, clippy, tests, sondes Playwright, releases avec SHA-256.
+- Documentation honnête : limites, incidents et non-testé documentés (SECURITY.md, SAFETY.md).
+
+## 🔐 Sécurité & contact
+
+- Signalement de vulnérabilité : voir `SECURITY.md` dans chaque dépôt (canal privé).
 - Contributions : issues et pull requests bienvenues.
+- Contact : contact@bissestudio.ch
