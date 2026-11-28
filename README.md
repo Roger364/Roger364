@@ -17,6 +17,13 @@ Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune d
 ## 📱 Apps & produits (Bisse Studio)
 
 - **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé (Google Play).
+
+### Développement Android
+
+- Applications mobiles **Android-first** (Flutter), offline-first et privacy-first : stockage local (Isar), état (Riverpod), monétisation (RevenueCat).
+- Cible Play Store (test fermé) pour SubAware ; autres apps en cours de préparation.
+- Pratiques : permissions minimales, pas de collecte de données, UX sobre.
+
 - **Bisse Studio** — site vitrine et catalogue apps : https://bissestudio.ch
 
 ## 🛠️ Pratiques
