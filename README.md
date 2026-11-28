@@ -1,5 +1,7 @@
 # Roger Briguet — Bisse Studio
 
+> 🇬🇧 English (default) · [🇫🇷 Français](README.fr.md)
+
 **Outils Windows locaux, réversibles et mesurés** + **apps mobiles privacy-first**.  
 Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune dépendance cloud obligatoire.
 
