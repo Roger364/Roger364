@@ -2,8 +2,12 @@
 
 > [🇬🇧 English](README.md) · 🇫🇷 Français (résumé)
 
-**Outils Windows locaux, réversibles et mesurés** + **apps mobiles privacy-first**.  
-Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune dépendance cloud obligatoire.
+**Bisse Studio** — studio indépendant suisse. Applications utiles sans publicité et outils Windows locaux, réversibles. Tout reste sur la machine de l’utilisateur ; pas de pistage, pas de cloud obligatoire.
+
+## 📱 Produits & apps
+
+- **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé sur Google Play. → https://bissestudio.ch/apps/
+- **Ætherfall** — web app/jeu (Vite + TypeScript, Cloudflare Workers). → https://github.com/Roger364/etherfall
 
 ## 🧰 Open source (outils Windows)
 
@@ -14,19 +18,8 @@ Tout reste sur la machine de l’utilisateur : aucune donnée envoyée, aucune d
 | [ecoclock-rs-web](https://github.com/Roger364/ecoclock-rs-web) | Configurateur web + crate Rust pour underclocker Windows sans pilote noyau. | TypeScript / Rust |
 | [hygropoint](https://github.com/Roger364/hygropoint) | Estimation de l’humidité relative à partir de données météo publiques. | TypeScript |
 
-## 📱 Apps & produits
-
-- **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé (Google Play).
-
-### Développement Android
-
-- Applications mobiles **Android-first** (Flutter), offline-first et privacy-first : stockage local (Isar), état (Riverpod), monétisation (RevenueCat).
-- Cible Play Store (test fermé) pour SubAware ; autres apps en cours de préparation.
-- Pratiques : permissions minimales, pas de collecte de données, UX sobre.
-
-- **Bisse Studio** — site vitrine : https://bissestudio.ch
-
 ## 🔐 Sécurité & contact
 
 - Signalement de vulnérabilité : voir `SECURITY.md` dans chaque dépôt.
 - Contact : contact@bissestudio.ch
+- Site : https://bissestudio.ch
