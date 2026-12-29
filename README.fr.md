@@ -2,11 +2,11 @@
 
 > [🇬🇧 English](README.md) · 🇫🇷 Français (résumé)
 
-**Bisse Studio** — studio indépendant suisse. Applications utiles sans publicité et outils Windows locaux, réversibles. Tout reste sur la machine de l’utilisateur ; pas de pistage, pas de cloud obligatoire.
+**Bisse Studio** — studio indépendant suisse. Applications utiles sans publicité et outils Windows locaux, réversibles. Les outils Windows s’exécutent localement et restent sur la machine de l’utilisateur. SubAware est une application avec compte : vos données sont stockées dans votre compte (Supabase) — aucune publicité, aucune revente, aucun pistage publicitaire.
 
 ## 📱 Produits & apps
 
-- **SubAware** — gestionnaire d’abonnements mobile (Flutter, Isar, RevenueCat), en test fermé sur Google Play. → https://bissestudio.ch/apps/
+- **SubAware** — gestionnaire d’abonnements mobile (React Native, Supabase, RevenueCat), en test fermé sur Google Play. → https://bissestudio.ch/apps/
 - **Ætherfall** — web app/jeu (Vite + TypeScript, Cloudflare Workers). → https://github.com/Roger364/etherfall
 
 ## 🧰 Open source (outils Windows)
@@ -23,3 +23,4 @@
 - Signalement de vulnérabilité : voir `SECURITY.md` dans chaque dépôt.
 - Contact : contact@bissestudio.ch
 - Site : https://bissestudio.ch
+- Confidentialité : https://bissestudio.ch/privacy/
